@@ -19,6 +19,7 @@
 | `AGENTS.md` | 仓库根（AI 会话自动读取的纪律） |
 | `AGENT-PLAYBOOK.md` | 仓库根（需求提问纪律） |
 | `entity-model.stub.md` | 仓库根改名 `entity-model.md`（业务事实唯一来源） |
+| `design-impl.stub.md` | 仓库根改名 `design-impl.md`（业务→实现的映射层：表映射/任务拆分/实现疑问） |
 | `docs/README.md` | `docs/README.md`（文档地图） |
 | `docs/templates/*` | `docs/templates/`（写规格/验证记录时套用） |
 

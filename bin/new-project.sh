@@ -11,6 +11,7 @@ mkdir -p "$TARGET/docs/spec" "$TARGET/docs/test" "$TARGET/docs/backup" "$TARGET/
 cp "$BASE/AGENTS.md"           "$TARGET/AGENTS.md"
 cp "$BASE/AGENT-PLAYBOOK.md"   "$TARGET/AGENT-PLAYBOOK.md"
 cp "$BASE/entity-model.stub.md" "$TARGET/entity-model.md"
+cp "$BASE/design-impl.stub.md" "$TARGET/design-impl.md"
 cp "$BASE/docs/README.md"      "$TARGET/docs/README.md"
 cp "$BASE/docs/templates/"*.md "$TARGET/docs/templates/"
 
