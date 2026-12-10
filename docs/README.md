@@ -23,4 +23,5 @@ docs/
 - spec：`YYYY-MM-DD-<标题>.md`，头部 frontmatter 含 `id/type/title/status/parent`，依赖写 `depends-on`；
 - spec 生命周期：`draft`（待确认）→ `approved`（用户已拍板）→ `done`（验收全勾）→ 归档；
 - 验证记录：`YYYY-MM-DD-<功能>-验证记录.md`；必须含改动清单、验证命令与实际输出、回滚方式、遗留；
-- 大改动交付顺序：现状文字流程图 → 用户确认 → 分步实施，每步一份验证记录。
+- 大改动交付顺序：现状文字流程图 → 用户确认 → 分步实施，每步一份验证记录；
+- **图表约定（diagram-as-code，2026-12-10 拍板）**：全仓库只用 Mermaid 一种语法（流程图/时序图/状态图/ER 图），写在文档正文的 ` ```mermaid ` 代码块里，GitHub 原生渲染，人与 AI 均可读源码检查；数据库 ER 图可用 Mermaid erDiagram 或 DBML；不引入图片格式图表与 PlantUML 等需额外渲染的第二语法，项目复杂到需要 C4 视角时再评估。
