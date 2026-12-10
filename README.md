@@ -28,11 +28,12 @@
 ## 功能特性
 
 - **三层纪律架构**：全局层（PI-Desktop + ThinkRail 插件，装一次到处用）、项目层（本仓库的 5 份文件）、习惯层（spec→实现→验证→记录 循环 + 每周回顾）；
-- **五层文档底座（pmq 实战验证回流）**：goal-and-requirements（目标/范围/红线）+ GLOSSARY（术语与禁止项）+ INDEX（核心件索引）+ 已知坑（出处化踩坑速查）+ 模块 SPEC 模板；
+- **五层文档底座（pmq 实战验证回流）+ 三层交付层**：goal-and-requirements（目标/范围/红线）+ GLOSSARY（术语与禁止项）+ INDEX（核心件索引）+ 已知坑（出处化踩坑速查）+ 模块 SPEC 模板；
 - **一条命令开新项目**：`bin/new-project.sh` 自动建目录、拷入纪律文件与 docs 骨架、`git init` + 首次提交；
 - **首次对话自动建规格图**：ThinkRail 插件全局生效，新项目第一次 AI 会话自动建规格图，无需任何操作；
 - **护栏开箱即用**：测试库隔离红线（测试只连 `*_test` 库，跑业务库直接拒绝）、`APP_ENV` 环境门控、CI（lint + 测试 + 构建）；
-- **需求逼到业务闭环**：AGENT-PLAYBOOK 的 E/D/Q 编号协议，AI 提问、你拍板、规则落档。
+- **需求逼到业务闭环**：AGENT-PLAYBOOK 的 E/D/Q 编号协议，AI 提问、你拍板、规则落档；
+- **交付可验收**：design-spec（视觉红线）→ test-strategy（自动化测试目标）→ 验收清单（行为逐项勾选），交付不再靠感觉。
 
 ## 快速开始
 
@@ -53,13 +54,15 @@
 | `AGENTS.md` | 仓库根（AI 会话自动读取的纪律） |
 | `AGENT-PLAYBOOK.md` | 仓库根（需求提问纪律） |
 | `goal-and-requirements.stub.md` | 仓库根改名 `goal-and-requirements.md`（目标/范围/红线） |
+| `design-spec.stub.md` | 仓库根改名 `design-spec.md`（视觉规格：token/组件约定/禁用清单；无 UI 项目可闲置） |
+| `test-strategy.stub.md` | 仓库根改名 `test-strategy.md`（测试目标与分层：测什么/不测什么） |
 | `entity-model.stub.md` | 仓库根改名 `entity-model.md`（业务事实唯一来源） |
 | `design-impl.stub.md` | 仓库根改名 `design-impl.md`（业务→实现的映射层：表映射/任务拆分/实现疑问） |
 | `docs/README.md` | `docs/README.md`（文档地图） |
 | `docs/GLOSSARY.stub.md` | `docs/GLOSSARY.md`（术语总表 + 别名对照 + 禁止项红线） |
 | `docs/INDEX.stub.md` | `docs/INDEX.md`（核心文档关键词索引） |
 | `docs/已知坑.stub.md` | `docs/已知坑.md`（踩坑速查，条条带出处+日期） |
-| `docs/templates/*` | `docs/templates/`（写规格/验证记录/模块 SPEC 时套用） |
+| `docs/templates/*` | `docs/templates/`（写规格/验证记录/模块 SPEC/验收清单时套用） |
 
 ## 导入后的第一次会话
 

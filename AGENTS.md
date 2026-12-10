@@ -12,7 +12,10 @@
 4. 术语对齐：`docs/GLOSSARY.md`（词义/别名/禁止项红线，写文档提需求前先对齐）；
 5. 设计映射文档：`<design-impl.md>`（实体→表映射、任务拆分、实现疑问清单）；
 6. `AGENT-PLAYBOOK.md`（提问纪律）；
-7. 相关缺陷/遗留记录：`docs/已知坑.md`（怪现象先对号）与 `<docs/test/ 遗留节>`。
+7. 测试目标：`test-strategy.md`（测什么/不测什么/覆盖底线）；
+8. 相关缺陷/遗留记录：`docs/已知坑.md`（怪现象先对号）与 `<docs/test/ 遗留节>`。
+
+涉及 UI 的任务另读 `design-spec.md`（视觉 token 与禁用清单）；交付时按 `docs/templates/验收清单-template.md` 出验收清单。
 
 规格与实际代码冲突时，先汇报冲突，不得按猜测实现。
 
