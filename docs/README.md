@@ -7,11 +7,16 @@
 ```
 docs/
 ├── README.md     本文件：文档地图与命名约定
+├── GLOSSARY.md   术语总表 + 别名对照 + 禁止项红线（全项目唯一维护处）
+├── INDEX.md      核心文档关键词索引（只索引开工必碰的核心件，不列全量 spec）
+├── 已知坑.md      踩坑速查，每条必须带出处+日期
 ├── spec/         需求与设计（唯一权威来源；frontmatter 入规格图）
 ├── test/         验证记录（每个功能/每批重构一份）
 ├── backup/       回滚 SQL、重构前基线与测试原始输出
 └── archive/      历史归档（只读追溯，不回流 spec/）
 ```
+
+多模块仓库：每个模块根目录放一份 `SPEC.md`（模板见 `docs/templates/SPEC-module-template.md`），记职责与现行口径；项目级目标与红线在根目录 `goal-and-requirements.md`。
 
 ## 命名与约定
 
